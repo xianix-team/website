@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sample Enterprise Agreement — Xianix by 99x</title>
+    <meta
+      name="description"
+      content="An illustrative, non-binding sample of the Xianix Enterprise Licence, Implementation & Support Agreement. All terms are negotiated per engagement."
+    />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ── Nav ── -->
+    <nav>
+      <a class="nav-logo" href="index.html">
+        <div class="logo-container">
+          <span class="logo-name">Xian<span class="logo-name-accent">ix</span></span>
+          <div class="by-99x-container">
+            <span class="by-99x">by</span>
+            <img src="img/99xlogo.svg" alt="99x Logo" class="logo-99x" />
+          </div>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="enterprise.html">Enterprise</a></li>
+        <li><a href="https://github.com/xianix-team" target="_blank" class="nav-github"><i data-lucide="github"></i> GitHub</a></li>
+      </ul>
+    </nav>
+
+    <div class="notice-banner">
+      <strong>Illustrative, non-binding sample.</strong> This document is a template
+      shown for reference only. It is not an offer, quote, or contract, and creates no
+      obligation on any party. Every term below — including licence scope, SLAs,
+      hours, fees, and legal clauses — is a placeholder negotiated and finalised per
+      engagement. It is not legal advice. Bracketed values such as
+      <span class="placeholder">[Customer]</span> are completed during contracting.
+    </div>
+
+    <main class="doc" id="main">
+      <p class="section-label">Sample agreement</p>
+      <h1>Xianix Enterprise Licence, Implementation &amp; Support Agreement</h1>
+      <p class="doc-meta">
+        Between <strong>99x</strong> ("Provider") and
+        <span class="placeholder">[Customer Legal Name]</span> ("Customer").
+        Effective date: <span class="placeholder">[Date]</span>.
+        Version: <span class="placeholder">[Draft]</span>.
+      </p>
+
+      <h2>0&ensp;Parties &amp; nature of this document</h2>
+      <p>
+        This Enterprise Licence, Implementation &amp; Support Agreement (the
+        "Agreement") is entered into between 99x, a software engineering company and
+        the maker of the Xianix platform (the "Provider"), and
+        <span class="placeholder">[Customer Legal Name]</span>, of
+        <span class="placeholder">[Address]</span> (the "Customer").
+      </p>
+      <p>
+        The Agreement combines three elements in one contract: (a) an annual licence
+        to operate the Xianix Supported Distribution in-house, (b) a one-time implementation
+        engagement, and (c) ongoing maintenance and support services. The underlying
+        Xians Agent Control Plane remains open source under the MIT License and is
+        <strong>not</strong> licensed under this Agreement; plugins developed by or
+        for the Customer remain the Customer's property.
+      </p>
+
+      <h2>1&ensp;Definitions</h2>
+      <dl>
+        <dt>Platform</dt>
+        <dd>
+          The Xianix agent-team platform and the official Xianix agent plugin set as
+          published by the Provider, excluding the Xians Agent Control Plane and
+          excluding Customer Plugins.
+        </dd>
+        <dt>Supported Distribution</dt>
+        <dd>
+          The tested, hardened, ready-to-deploy builds of the Platform published by
+          the Provider through the supported release line, together with the updates,
+          hotfixes, and backports delivered under clause 4. The Supported Distribution
+          is licensed under this Agreement; Platform source code openly published by
+          the Provider may be inspected, and used for evaluation and non-commercial
+          purposes, free of charge under the terms accompanying it.
+        </dd>
+        <dt>Control Plane</dt>
+        <dd>
+          The Xians Agent Control Plane, MIT-licensed open-source software self-hosted
+          by the Customer, optionally covered by a separate Xians ACP Commercial
+          Support agreement.
+        </dd>
+        <dt>Customer Plugins</dt>
+        <dd>
+          Agents and plugins built by or for the Customer as standard Claude Code
+          plugins. These are the Customer's property and are out of scope of the
+          licence grant and support obligations except as agreed in writing.
+        </dd>
+        <dt>Licensed Team</dt>
+        <dd>
+          A software delivery team of up to <span class="placeholder">[N]</span>
+          members authorised to use the Platform. The number of Licensed Teams is set
+          in the Order Form.
+        </dd>
+        <dt>Supported Deployment</dt>
+        <dd>
+          A production installation of the Platform on infrastructure the Customer
+          controls. Non-production environments are covered as set out in clause 10.
+        </dd>
+        <dt>Business Hours</dt>
+        <dd>
+          <span class="placeholder">[09:00–17:00, Mon–Fri, Customer's primary timezone]</span>,
+          excluding Provider public holidays.
+        </dd>
+        <dt>Response Time</dt>
+        <dd>
+          The time between the Customer logging a valid support request and a Provider
+          engineer acknowledging it and beginning active work — not an automated
+          acknowledgement.
+        </dd>
+      </dl>
+
+      <h2>2&ensp;Licence grant &amp; restrictions</h2>
+      <p>
+        Subject to payment of the licence fees, the Provider grants the Customer a
+        non-exclusive, non-transferable licence for the Term to install and operate
+        the <strong>Supported Distribution</strong> in production on infrastructure
+        the Customer controls, for use by the Licensed Teams for the Customer's
+        internal software delivery.
+      </p>
+      <ul>
+        <li>The licence is per Licensed Team, per year, as set out in the Order Form;</li>
+        <li>Production and commercial use of the Supported Distribution requires a current paid licence; evaluation, educational, and non-commercial use of the Platform is free of charge;</li>
+        <li>The Customer may not sublicense, resell, or provide the Platform as a service to third parties;</li>
+        <li>The Customer may modify configurations, prompts, and guardrail policies for internal use; redistribution of the Supported Distribution or the official agent set is not permitted;</li>
+        <li>Nothing in this Agreement restricts the Customer's rights to the MIT-licensed Control Plane or to Customer Plugins.</li>
+      </ul>
+
+      <h2>3&ensp;Implementation services &amp; acceptance</h2>
+      <p>
+        The Provider will deliver a fixed-scope implementation engagement as described
+        in the Statement of Work, typically covering:
+      </p>
+      <ul>
+        <li>Provisioning the Platform on the Customer's infrastructure alongside the Customer's Control Plane installation;</li>
+        <li>Integration with the Customer's repositories and lifecycle tooling (<span class="placeholder">[GitHub / Azure DevOps / other]</span>);</li>
+        <li>Configuration of guardrails, human checkpoints, and access controls to the Customer's policies;</li>
+        <li>Enablement sessions for the Licensed Teams and platform operators;</li>
+        <li>Handover against the acceptance criteria in the Statement of Work.</li>
+      </ul>
+      <p>
+        Acceptance occurs when the acceptance criteria are met or when the Customer
+        uses the Platform in production, whichever is earlier. Defects notified within
+        <span class="placeholder">[30 days]</span> of acceptance are remedied at no
+        additional charge.
+      </p>
+
+      <h2>4&ensp;Maintenance &amp; updates ("Xianix Updates")</h2>
+      <p>During the Term, the Provider will:</p>
+      <ul>
+        <li>Make Platform updates, improvements, and fixes available to the Customer;</li>
+        <li>Apply timely dependency and security updates to the supported release line;</li>
+        <li>Backport critical fixes and security patches to the Customer's supported version, so the Customer is not forced to take a major upgrade to receive a fix;</li>
+        <li>Provide release notes and, for major versions, a tested migration guide covering breaking changes and upgrade steps;</li>
+        <li>Flag deprecations at least <span class="placeholder">[one release cycle]</span> in advance.</li>
+      </ul>
+
+      <h2>5&ensp;Support &amp; response SLAs</h2>
+      <p>Support is provided in two categories:</p>
+      <ul>
+        <li>
+          <strong>Incident support</strong> — for defects and issues affecting the
+          Customer's operation of the Supported Distribution. Incident cases are
+          <strong>unlimited in number</strong> and handled against the severity-based
+          response targets below;
+        </li>
+        <li>
+          <strong>Query support</strong> — for best-practice, usage, and how-to
+          questions. Queries are answered within
+          <span class="placeholder">[1 business day]</span> and drawn from the
+          advisory-hours allowance in the Order Form; additional hours are available
+          as Additional Services under clause 9.
+        </li>
+      </ul>
+      <p>
+        Incidents are classified by severity. The figures below are
+        <strong>illustrative</strong> and finalised per engagement.
+      </p>
+      <div class="ent-table-wrap">
+        <table class="ent-table">
+          <caption class="table-note">Illustrative response-time targets by severity and tier</caption>
+          <thead>
+            <tr>
+              <th>Severity</th>
+              <th>Definition</th>
+              <th>Standard (9×5)</th>
+              <th>Enterprise (24×7)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>S1 — Critical</td>
+              <td>Platform down or unusable in production. No workaround.</td>
+              <td>Same business day</td>
+              <td>Within 1 hour</td>
+            </tr>
+            <tr>
+              <td>S2 — High</td>
+              <td>Major degradation; workaround exists but is painful.</td>
+              <td>Next business day</td>
+              <td>Within 4 hours</td>
+            </tr>
+            <tr>
+              <td>S3 — Medium</td>
+              <td>Minor impact; a reasonable workaround exists.</td>
+              <td>2 business days</td>
+              <td>1 business day</td>
+            </tr>
+            <tr>
+              <td>S4 — Low</td>
+              <td>Questions, documentation, and feature requests.</td>
+              <td>3 business days</td>
+              <td>2 business days</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Response targets commit the Provider to begin work, not to a guaranteed
+        resolution time. For S1 incidents the Provider works continuously during the
+        applicable support window until a workaround or fix is in place, with status
+        updates at an agreed cadence
+        (<span class="placeholder">[e.g. every 4 hours for S1]</span>).
+      </p>
+
+      <h2>6&ensp;Security &amp; vulnerability management</h2>
+      <p>
+        The Provider runs automated scanning (SAST and dependency analysis) against
+        the Platform's repositories and conducts periodic manual assessments.
+        Remediation targets are mapped to CVSS severity (illustrative):
+      </p>
+      <ul>
+        <li><strong>CVSS ≥ 9.0 (Critical):</strong> patch or mitigation within <span class="placeholder">[24 hours]</span> of confirmation;</li>
+        <li><strong>CVSS 7.0–8.9 (High):</strong> within <span class="placeholder">[72 hours]</span>;</li>
+        <li><strong>CVSS &lt; 7.0:</strong> within <span class="placeholder">[30 days]</span> or the next scheduled release.</li>
+      </ul>
+      <p>
+        The Customer receives private vulnerability advisories with remediation
+        guidance ahead of public disclosure, under the confidentiality terms of this
+        Agreement.
+      </p>
+
+      <h2>7&ensp;Data protection (GDPR)</h2>
+      <p>
+        The Platform runs on the Customer's infrastructure; personal data processed by
+        agents in the course of the Customer's delivery work remains under the
+        Customer's control, with the Customer acting as controller.
+      </p>
+      <ul>
+        <li>
+          Where the Provider accesses Customer systems or data for implementation or
+          support, the Provider acts as a processor under the Data Processing
+          Agreement at <span class="placeholder">[Annex — DPA]</span>, which sets out
+          subject matter, duration, purposes, security measures, sub-processors,
+          international-transfer safeguards, and audit rights per Article 28 GDPR;
+        </li>
+        <li>
+          Agent reasoning is performed via the Customer's agreed foundation-model
+          arrangement (<span class="placeholder">[Customer's Claude API agreement / other]</span>);
+          the model vendor's data-handling terms apply to that processing and are
+          identified in the DPA;
+        </li>
+        <li>
+          The Provider notifies the Customer without undue delay of any personal data
+          breach affecting the Provider's processing.
+        </li>
+      </ul>
+
+      <h2>8&ensp;AI regulatory roles (EU AI Act)</h2>
+      <p>The parties allocate roles under Regulation (EU) 2024/1689 as follows:</p>
+      <ul>
+        <li>
+          The Customer deploys the Platform for its internal software delivery and
+          acts as <strong>deployer</strong> of the AI system in its use context;
+        </li>
+        <li>
+          Obligations attaching to the underlying general-purpose AI model rest with
+          the foundation-model provider
+          (<span class="placeholder">[model vendor]</span>), not with 99x or the Customer;
+        </li>
+        <li>
+          The Provider supports the Customer's oversight and transparency duties
+          through the Platform's design: inspectable prompts, explicit human
+          checkpoints, and recorded agent activity;
+        </li>
+        <li>
+          If the Customer intends to use the Platform in a context that may be
+          classified as high-risk under the AI Act, the parties will agree additional
+          measures in writing before such use.
+        </li>
+      </ul>
+
+      <h2>9&ensp;Fees &amp; payment</h2>
+      <p>
+        Fees comprise the annual platform licence, the one-time implementation fee,
+        and the annual maintenance &amp; support fee. The figures below are
+        <strong>illustrative</strong> and confirmed in the Order Form:
+      </p>
+      <div class="ent-table-wrap">
+        <table class="ent-table">
+          <caption class="table-note">Illustrative fee structure</caption>
+          <thead>
+            <tr>
+              <th>Component</th>
+              <th>Basis</th>
+              <th>Indicative fee</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Supported distribution licence — first team</td>
+              <td>Annual, per Licensed Team</td>
+              <td>from ~USD 60,000 / year</td>
+            </tr>
+            <tr>
+              <td>Supported distribution licence — each additional team</td>
+              <td>Annual, per Licensed Team</td>
+              <td>~USD 15,000 / year</td>
+            </tr>
+            <tr>
+              <td>Implementation &amp; integration</td>
+              <td>One-time, fixed scope per SOW</td>
+              <td>from ~USD 35,000</td>
+            </tr>
+            <tr>
+              <td>Maintenance &amp; support</td>
+              <td>Annual, per Supported Deployment</td>
+              <td>from ~USD 18,000 / year</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Fees are exclusive of applicable taxes. Invoiced
+        <span class="placeholder">[annually in advance]</span>; payable within
+        <span class="placeholder">[30]</span> days. Work beyond the agreed scope —
+        custom feature development, bespoke integrations, additional enablement — is
+        provided as Additional Services under a separate statement of work at
+        <span class="placeholder">[rate]</span>.
+      </p>
+
+      <h2>10&ensp;Environments</h2>
+      <p>
+        The licence and support cover <span class="placeholder">[N]</span> production
+        deployment(s). Non-production environments (development, test, staging) are
+        included or discounted as set out in the Order Form.
+      </p>
+
+      <h2>11&ensp;Term, renewal &amp; termination</h2>
+      <p>
+        The initial Term is <span class="placeholder">[12 months]</span> from the
+        effective date, renewing for successive
+        <span class="placeholder">[12-month]</span> periods unless either party gives
+        <span class="placeholder">[60 days']</span> written notice. Either party may
+        terminate for material breach not cured within
+        <span class="placeholder">[30 days]</span> of notice.
+      </p>
+      <p>
+        On expiry or termination: the Customer's rights to operate the Supported
+        Distribution in production end at the close of the then-current licence
+        period, while free evaluation and non-commercial use remains available; the
+        Customer's Control Plane
+        installation (MIT-licensed) and Customer Plugins are unaffected. The Provider
+        will provide reasonable wind-down assistance, including export of Customer
+        configurations and records, for <span class="placeholder">[60 days]</span>
+        after termination.
+      </p>
+
+      <h2>12&ensp;Exclusions</h2>
+      <p>Unless agreed in writing, support does not cover:</p>
+      <ul>
+        <li>Defects in Customer Plugins, Customer code, third-party integrations, or foundation-model behaviour;</li>
+        <li>Builds the Customer has modified away from the supported release line;</li>
+        <li>The Control Plane layer (covered, if desired, by a separate Xians ACP Commercial Support agreement);</li>
+        <li>Third-party infrastructure, cloud, networking, or hardware issues;</li>
+        <li>Custom development and professional services (handled as Additional Services under clause 9).</li>
+      </ul>
+
+      <h2>13&ensp;Confidentiality &amp; IP</h2>
+      <p>
+        Each party protects the other's confidential information with at least the
+        care it applies to its own. The Provider retains all intellectual property in
+        the Platform; the Customer retains all intellectual property in its data, its
+        code, and Customer Plugins. Feedback may be used by the Provider to improve
+        the Platform without identifying the Customer.
+      </p>
+
+      <h2>14&ensp;Warranties &amp; limitation of liability</h2>
+      <p>
+        The Provider warrants that services will be performed in a professional and
+        workmanlike manner and that the Platform will materially conform to its
+        documentation during the Term. AI agent output is probabilistic and reviewed
+        through the Platform's human checkpoints; the Provider does not warrant the
+        correctness of individual agent outputs, and responsibility for accepting or
+        rejecting agent output rests with the Customer's authorised reviewers. To the
+        maximum extent permitted by law, the Provider's aggregate liability under this
+        Agreement is limited to the fees paid by the Customer in the
+        <span class="placeholder">[12 months]</span> preceding the claim. Neither
+        party is liable for indirect or consequential loss.
+        <em>(Final legal terms are set by the parties' counsel.)</em>
+      </p>
+
+      <h2>15&ensp;Signatures</h2>
+      <p>For illustration only. No signature here creates any obligation.</p>
+      <div class="sig-grid">
+        <div class="sig-block">
+          <strong>For 99x (Provider)</strong>
+          <p>Name: <span class="placeholder">[Name]</span></p>
+          <p>Title: <span class="placeholder">[Title]</span></p>
+          <p>Date: <span class="placeholder">[Date]</span></p>
+        </div>
+        <div class="sig-block">
+          <strong>For <span class="placeholder">[Customer]</span></strong>
+          <p>Name: <span class="placeholder">[Name]</span></p>
+          <p>Title: <span class="placeholder">[Title]</span></p>
+          <p>Date: <span class="placeholder">[Date]</span></p>
+        </div>
+      </div>
+    </main>
+
+    <!-- ── CTA ── -->
+    <section class="cta-section">
+      <h2>Want a real proposal?</h2>
+      <p>
+        This is only a sample. Talk to 99x and we will tailor an agreement — licence
+        scope, SLAs, and fees — to your teams and deployment.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:hello@99x.io?subject=Xianix%20Enterprise%20Agreement">Talk to us</a>
+        <a class="btn btn-outline" href="enterprise.html">Back to Enterprise Setup</a>
+      </div>
+    </section>
+
+    <!-- ── Footer ── -->
+    <footer>
+      Built by <a href="https://99x.io" target="_blank">99x</a> &mdash;
+      <a href="index.html">Home</a> &mdash;
+      <a href="enterprise.html">Enterprise</a> &mdash;
+      <a href="https://github.com/xianix-team" target="_blank">View on GitHub</a>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
