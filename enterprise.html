@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>In-house Enterprise Setup — Xianix by 99x</title>
+    <meta
+      name="description"
+      content="Run Xianix on your own infrastructure. Annual platform licence, guided implementation, and managed maintenance from 99x — with your data staying on your systems."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ── Nav ── -->
+    <nav>
+      <a class="nav-logo" href="index.html">
+        <div class="logo-container">
+          <span class="logo-name">Xian<span class="logo-name-accent">ix</span></span>
+          <div class="by-99x-container">
+            <span class="by-99x">by</span>
+            <img src="img/99xlogo.svg" alt="99x Logo" class="logo-99x" />
+          </div>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#pod">Delivery Pods</a></li>
+        <li><a href="index.html#cxo">Pairing</a></li>
+        <li><a href="index.html#agents">Agents</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="enterprise.html">Enterprise</a></li>
+        <li><a href="https://github.com/xianix-team" target="_blank" class="nav-github"><i data-lucide="github"></i> GitHub</a></li>
+      </ul>
+    </nav>
+
+    <!-- ── Hero ── -->
+    <section class="hero">
+      <span class="hero-badge">In-house Enterprise Setup · by 99x</span>
+      <h1>
+        Run Xianix on <span>your</span> infrastructure.<br />
+        With <span>99x</span> behind it.
+      </h1>
+      <p>
+        The full Xianix agent team — deployed inside your network, integrated with your
+        stack, and maintained by the engineers who built it. Your code and your data
+        never leave your environment.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:hello@99x.io?subject=Xianix%20In-house%20Enterprise%20Setup">Talk to us</a>
+        <a class="btn btn-outline" href="enterprise-agreement.html">View a sample agreement</a>
+      </div>
+      <div class="hero-meta">
+        <span>Self-hosted</span>
+        <span class="dot">·</span>
+        <span>GitHub &amp; Azure DevOps</span>
+        <span class="dot">·</span>
+        <span>Claude-powered</span>
+        <span class="dot">·</span>
+        <span>Docker-ready</span>
+      </div>
+    </section>
+
+    <!-- ── Moat strip ── -->
+    <div class="moat-strip">
+      <div class="moat-years">
+        25
+        <small>Years</small>
+      </div>
+      <div class="moat-claim">
+        Of product &amp; platform engineering expertise.<br />
+        <strong>The team that built Xianix provisions, integrates, and maintains your deployment.</strong>
+      </div>
+      <span class="moat-pill">SOC2-aligned</span>
+      <span class="moat-pill">ISO 9001, 27001, and GDPR-compliant</span>
+    </div>
+
+    <!-- ── Commercial structure ── -->
+    <section class="section" id="structure">
+      <div class="section-inner">
+        <p class="section-label">How it's structured</p>
+        <h2 class="section-title">Three components. No surprises.</h2>
+        <p class="section-subtitle">
+          An in-house setup is a licence plus two services — each mapped to concrete
+          deliverables and agreed in writing before work starts. Figures shown are
+          indicative starting points; final terms are confirmed during contracting.
+        </p>
+
+        <div class="ent-grid">
+          <div class="ent-card">
+            <span class="ent-card-icon"><i data-lucide="key-round"></i></span>
+            <h3>Supported distribution licence</h3>
+            <p>
+              An annual licence to run the Xianix <strong>supported distribution</strong>
+              in production — the tested, hardened, ready-to-deploy builds of the
+              platform and official agent set, priced per team. The source remains
+              open to inspect; evaluation and non-commercial use is free.
+            </p>
+            <div class="ent-price">
+              <strong>from ~USD 60,000 / year</strong><br />
+              first team · ~USD 15,000 / year per additional team
+            </div>
+          </div>
+          <div class="ent-card">
+            <span class="ent-card-icon"><i data-lucide="wrench"></i></span>
+            <h3>Implementation &amp; integration</h3>
+            <p>
+              A one-time, fixed-scope engagement: 99x engineers provision the
+              environment, connect your repositories and lifecycle tooling, configure
+              guardrails to your policies, and hand over against agreed acceptance
+              criteria.
+            </p>
+            <div class="ent-price">
+              <strong>from ~USD 35,000</strong><br />
+              one-time, scoped per environment
+            </div>
+          </div>
+          <div class="ent-card">
+            <span class="ent-card-icon"><i data-lucide="refresh-cw"></i></span>
+            <h3>Xianix Updates &amp; support</h3>
+            <p>
+              Continuous delivery of tested updates, hotfixes, security patches, and
+              version backports for your supported builds — plus incident support with
+              severity-based SLAs (unlimited cases) and metered advisory hours for
+              best-practice and usage questions.
+            </p>
+            <div class="ent-price">
+              <strong>from ~USD 18,000 / year</strong><br />
+              per production deployment
+            </div>
+          </div>
+        </div>
+        <p class="table-note">
+          Indicative pricing, USD, exclusive of taxes. Multi-team and multi-year
+          arrangements are agreed per engagement.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Layered architecture ── -->
+    <section class="section section-alt" id="architecture">
+      <div class="section-inner">
+        <p class="section-label">Architecture</p>
+        <h2 class="section-title">A layered setup you control</h2>
+        <p class="section-subtitle">
+          Xianix runs on the open-source
+          <a href="https://xians.ai" target="_blank" rel="noopener noreferrer">Xians Agent Control Plane</a>
+          (MIT-licensed), self-hosted on your infrastructure. Each layer has a clear
+          owner and a clear commercial status — so your security and procurement teams
+          know exactly what they are running and under what terms.
+        </p>
+
+        <div class="arch-stack" role="img" aria-label="Deployment stack: your plugins on top of the licensed Xianix platform, running on self-hosted Xians ACP on your infrastructure">
+          <div class="arch-layer arch-layer-yours">
+            <div>
+              <div class="arch-layer-title">Your agents &amp; plugins</div>
+              <div class="arch-layer-desc">Standard Claude Code plugins you build or adopt. Yours, portable, no lock-in.</div>
+            </div>
+            <span class="arch-tag arch-tag-yours">Yours</span>
+          </div>
+          <div class="arch-layer arch-layer-licensed">
+            <div>
+              <div class="arch-layer-title">Xianix platform &amp; official agents</div>
+              <div class="arch-layer-desc">Orchestration, guardrails, lifecycle integration, official agent set — run from the supported distribution.</div>
+            </div>
+            <span class="arch-tag arch-tag-licensed">Supported distribution · licensed annually</span>
+          </div>
+          <div class="arch-layer">
+            <div>
+              <div class="arch-layer-title">Xians Agent Control Plane</div>
+              <div class="arch-layer-desc">MIT open source. Self-hosted by you, with optional <a href="https://xians.ai/commercial.html" target="_blank" rel="noopener noreferrer">commercial support from 99x</a>.</div>
+            </div>
+            <span class="arch-tag">MIT · self-hosted</span>
+          </div>
+          <div class="arch-layer arch-layer-yours">
+            <div>
+              <div class="arch-layer-title">Your infrastructure</div>
+              <div class="arch-layer-desc">Your cloud or data centre, your network boundary, your identity and access controls.</div>
+            </div>
+            <span class="arch-tag arch-tag-yours">Yours</span>
+          </div>
+        </div>
+        <p class="table-note" style="text-align:center;">
+          Many enterprise customers pair the Xianix licence with a
+          <a href="https://xians.ai/commercial.html" target="_blank" rel="noopener noreferrer">Xians ACP Commercial Support</a>
+          subscription so both layers carry SLAs from 99x.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Data & compliance ── -->
+    <section class="section" id="compliance">
+      <div class="section-inner">
+        <p class="section-label">Data &amp; compliance</p>
+        <h2 class="section-title">Built for regulated environments</h2>
+        <p class="section-subtitle">
+          Self-hosting changes the compliance conversation: your source code, work
+          items, and personal data stay on systems you control.
+        </p>
+
+        <div class="comp-grid">
+          <div class="ent-card">
+            <span class="ent-card-icon"><i data-lucide="shield-check"></i></span>
+            <h3>GDPR posture</h3>
+            <p>
+              Data processed by agents stays inside your environment. 99x accesses
+              your systems only for implementation and support, under a Data
+              Processing Agreement with defined purposes, sub-processor terms, and
+              audit rights.
+            </p>
+          </div>
+          <div class="ent-card">
+            <span class="ent-card-icon"><i data-lucide="scale"></i></span>
+            <h3>EU AI Act clarity</h3>
+            <p>
+              The agreement allocates roles explicitly: your organisation acts as
+              deployer of the AI system, with the underlying model provider's
+              obligations sitting with the foundation-model vendor. Xianix's
+              human-checkpoint design supports your oversight and transparency duties.
+            </p>
+          </div>
+          <div class="ent-card">
+            <span class="ent-card-icon"><i data-lucide="eye"></i></span>
+            <h3>Auditable by design</h3>
+            <p>
+              Open, inspectable prompts; explicit human approval gates; and recorded
+              agent activity — so internal audit and security teams can see what
+              agents did, why, and where a human decided.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ── -->
+    <section class="section section-alt" id="faq">
+      <div class="section-inner">
+        <p class="section-label">FAQ</p>
+        <h2 class="section-title">Common questions</h2>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>What exactly is licensed, and what is open source?</summary>
+            <p>
+              The Xians Agent Control Plane is MIT-licensed open source. Xianix source
+              is open to inspect, and evaluation or non-commercial use is free. What
+              the annual licence covers is the <strong>supported distribution</strong> —
+              the tested, hardened builds of the platform and official agent set,
+              with updates, that you run in production. Agents and plugins you build
+              are standard Claude Code plugins — they are yours, and they run with or
+              without Xianix.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens if we don't renew the licence?</summary>
+            <p>
+              Your Xians ACP layer and your own plugins are unaffected — they are MIT
+              licensed and yours respectively. Rights to run the supported
+              distribution in production, along with updates, security patches, and
+              support, end with the licence term; evaluation and non-commercial use
+              remains free. Wind-down assistance and data export are covered in the
+              agreement so you are never stranded.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Do we also need a Xians ACP support contract?</summary>
+            <p>
+              It's optional but recommended for production. The Xianix agreement covers
+              the Xianix layer; ACP Commercial Support adds SLAs, security advisories,
+              and LTS builds for the control plane underneath. Many customers take both
+              so the whole stack carries 99x commitments.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Where does our data go?</summary>
+            <p>
+              Repositories, work items, and agent context remain on your
+              infrastructure. Agent reasoning uses your chosen Claude API arrangement
+              (your keys or an agreed setup), subject to the model vendor's terms. 99x
+              receives personal data only when supporting you, under the DPA.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>How does this relate to per-agent pod pricing?</summary>
+            <p>
+              Per-agent pricing applies to Xianix delivered inside a 99x pod
+              engagement. The in-house enterprise setup is for organisations that want
+              to run Xianix themselves, on their own infrastructure, with their own
+              teams — 99x provides the licence, implementation, and upkeep.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Is the sample agreement the actual contract?</summary>
+            <p>
+              No — it's an illustrative template showing how an engagement is
+              structured. Every figure and clause is finalised per engagement with
+              both parties' counsel.
+              <a href="enterprise-agreement.html">View the sample agreement</a>.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="cta-section">
+      <h2>Ready to bring Xianix in-house?</h2>
+      <p>
+        Tell us about your teams, your stack, and your compliance requirements.
+        We'll walk you through the setup, the agreement, and a deployment plan.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:hello@99x.io?subject=Xianix%20In-house%20Enterprise%20Setup">Talk to 99x</a>
+        <a class="btn btn-outline" href="enterprise-agreement.html">View a sample agreement</a>
+      </div>
+    </section>
+
+    <!-- ── Footer ── -->
+    <footer>
+      Built by <a href="https://99x.io" target="_blank">99x</a> &mdash;
+      <a href="index.html">Home</a> &mdash;
+      <a href="enterprise.html">Enterprise</a> &mdash;
+      <a href="enterprise-agreement.html">Sample agreement</a> &mdash;
+      <a href="https://github.com/xianix-team" target="_blank">View on GitHub</a>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
